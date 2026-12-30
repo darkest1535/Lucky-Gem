@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="Discover Lucky Gem jewellery collections and enquire directly with our Srinagar boutique.">
+  <title>Lucky Gem — Fine Jewellery, Thoughtfully Chosen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">A considered collection of jewellery · Srinagar, Kashmir</div>
+  <header class="site-header">
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <a class="wordmark" href="#home" aria-label="Lucky Gem home">LUCKY GEM<span>SRINAGAR</span></a>
+    <a class="header-contact" href="#contact">CONTACT <span>↗</span></a>
+  </header>
+  <nav class="drawer" id="drawer" aria-hidden="true">
+    <button class="drawer-close" id="drawerClose" aria-label="Close navigation">×</button>
+    <p class="eyebrow">EXPLORE LUCKY GEM</p>
+    <a href="#home">Home <span>01</span></a><a href="#collections">Collections <span>02</span></a>
+    <a href="#story">Our story <span>03</span></a><a href="#visit">Visit us <span>04</span></a><a href="#contact">Contact <span>05</span></a>
+    <p class="drawer-note">Jewellery, chosen with care.</p>
+  </nav>
+  <div class="scrim" id="scrim"></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE LUCKY GEM COLLECTION</p>
+        <h1>Jewellery with<br><em>meaning.</em></h1>
+        <p class="hero-text">Discover thoughtfully selected pieces, from timeless classics to designs inspired by Kashmir.</p>
+        <a class="text-link" href="#collections">EXPLORE COLLECTIONS <span>↘</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Fine gold jewellery arranged in a warm editorial setting"></div>
+      <div class="hero-index">01 / A CLOSER LOOK</div>
+    </section>
+
+    <section class="intro section-pad">
+      <p class="eyebrow">A PERSONAL APPROACH</p>
+      <p class="intro-line">A piece can mark a moment, carry a memory, or become part of your everyday.</p>
+      <p class="intro-sub">Explore the world of Lucky Gem.</p>
+    </section>
+
+    <section class="collections section-pad" id="collections">
+      <div class="section-heading"><div><p class="eyebrow">DISCOVER</p><h2>Our collections</h2></div><p class="muted">Find a piece that feels like yours.</p></div>
+      <div class="collection-grid">
+        <a class="collection-card tall" href="#contact"><div class="collection-img img-gold"></div><div class="collection-meta"><h3>Gold jewellery</h3><span>ENQUIRE ↗</span></div></a>
+        <a class="collection-card" href="#contact"><div class="collection-img img-silver"></div><div class="collection-meta"><h3>Silver & Kashmiri designs</h3><span>ENQUIRE ↗</span></div></a>
+        <a class="collection-card" href="#contact"><div class="collection-img img-gems"></div><div class="collection-meta"><h3>Gemstones</h3><span>ENQUIRE ↗</span></div></a>
+        <a class="collection-card" href="#contact"><div class="collection-img img-diamond"></div><div class="collection-meta"><h3>Diamond jewellery</h3><span>ENQUIRE ↗</span></div></a>
+      </div>
+      <p class="small-note">Collection categories are editable. Add verified product photos and details before publishing.</p>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image" role="img" aria-label="Jewellery craftsmanship detail"></div>
+      <div class="story-copy"><p class="eyebrow">THE STORY</p><h2>Made for the<br><em>moments that matter.</em></h2><p>At Lucky Gem, discovering jewellery should feel personal. Visit us to explore our collections, ask questions and find a piece that suits your occasion and style.</p><a class="text-link" href="#visit">GET TO KNOW US <span>↗</span></a></div>
+    </section>
+
+    <section class="visit section-pad" id="visit">
+      <p class="eyebrow">COME SAY HELLO</p><h2>We'd love to<br><em>welcome you.</em></h2>
+      <p class="muted">Visit our boutique in Srinagar, Kashmir, or contact us to enquire about a piece.</p>
+      <a class="button-outline" href="#contact">VISIT & CONTACT DETAILS</a>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-top"><div><a class="footer-logo" href="#home">LUCKY GEM</a><p>Jewellery, chosen with care.</p></div><div class="footer-links"><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#visit">Visit us</a></div></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Lucky Gem</span><span>Srinagar · Kashmir</span><a id="whatsappLink" href="#" target="_blank" rel="noopener">WHATSAPP ENQUIRY ↗</a></div>
+  </footer>
+  <script src="config.js"></script><script src="script.js"></script>
+</body></html>
