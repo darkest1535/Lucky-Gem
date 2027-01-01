@@ -1,2 +1,5 @@
-// Add verified shop contact details before launch.
-window.LUCKY_GEM_CONFIG={whatsappNumber:"ADD_WHATSAPP_NUMBER",businessAddress:"Add verified Lucky Gem address, Srinagar"};
+// IMPORTANT: replace these placeholders with verified Lucky Gem business details.
+window.LUCKY_GEM_CONFIG = {
+  whatsappNumber: "ADD_WHATSAPP_NUMBER",
+  businessAddress: "Srinagar, Kashmir"
+};
